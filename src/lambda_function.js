@@ -8,8 +8,8 @@ import healthRoutes from "./routes/healthRoutes.js";
 const app = express();
 app.use(express.json());
 
-app.use('/auto-lambda-alphaverse-user-shipping-details/health', healthRoutes);
-app.use('/auto-lambda-alphaverse-user-shipping-details/user-shipping-details', userShippingRoutes);
+app.use('/auto-lambda-user-shipping-details/health', healthRoutes);
+app.use('/auto-lambda-user-shipping-details/user-shipping-details', userShippingRoutes);
 
 const server = serverless.createServer(app);
 
