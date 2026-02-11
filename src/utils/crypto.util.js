@@ -3,10 +3,10 @@ import crypto from "crypto";
 const ALGO = "aes-256-gcm";
 const IV_LENGTH = 12;
 
+const ENCRYPTION_KEY_B64 = "abDE8WXjFfFgbnUdjQFMVTXRcggLt7024X+5kIvvWfg=";
+
 const getKey = () => {
-  const raw = process.env.ENCRYPTION_KEY;
-  if (!raw) throw new Error("MISSING_ENCRYPTION_KEY");
-  const key = Buffer.from(raw, "base64");
+  const key = Buffer.from(ENCRYPTION_KEY_B64, "base64");
   if (key.length !== 32) throw new Error("INVALID_ENCRYPTION_KEY");
   return key;
 };
