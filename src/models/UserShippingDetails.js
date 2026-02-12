@@ -10,7 +10,7 @@ const UserShippingDetails = sequelize.define("user_shipping_details", {
   },
 
   user_id: {
-    type: DataTypes.UUID,
+    type: DataTypes.STRING(255),
     allowNull: false,
   },
 
