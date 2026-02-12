@@ -327,6 +327,6 @@ export const deleteUserShippingDetails = async (req, res) => {
     return res.status(200).json(decryptRecord(record));
   } catch (error) {
     console.error("[DeleteUserShippingDetails][Error]", error);
-    return respondNoSuchUser(res);
+    return respondNoSuchUser(res); 
   }
 };
