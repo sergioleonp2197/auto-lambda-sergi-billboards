@@ -1,0 +1,39 @@
+{
+  "name": "auto-lambda-user-shipping-details",
+  "version": "1.0.0",
+  "description": "API to manage user shipping details.",
+  "type": "module",
+  "private": true,
+  "main": "lambda_function.js",
+  "scripts": {
+    "start": "node lambda_function.js",
+    "dev": "nodemon lambda_function.js",
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest",
+    "test:watch": "NODE_OPTIONS=--experimental-vm-modules jest --watch",
+    "test:coverage": "NODE_OPTIONS=--experimental-vm-modules jest --coverage",
+    "test:coverage:html": "NODE_OPTIONS=--experimental-vm-modules jest --coverage --coverageReporters=html"
+  },
+  "keywords": [
+    "alphaverse",
+    "lambda",
+    "express",
+    "sequelize",
+    "postgres",
+    "user-shipping-details"
+  ],
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.864.0",
+    "aws-serverless-express": "^3.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "pg": "^8.13.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.6"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.9",
+    "supertest": "^6.3.3"
+  }
+}
