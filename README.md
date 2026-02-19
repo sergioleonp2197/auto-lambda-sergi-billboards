@@ -27,6 +27,7 @@ Generate a valid key:
 node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
 ```
 
+
 **Database**
 
 Expected table: UserShippingDetails (one row per user).
